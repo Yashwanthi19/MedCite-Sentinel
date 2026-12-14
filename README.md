@@ -57,10 +57,7 @@ Then open:
 http://127.0.0.1:8000
 ```
 
-If you prefer to run it directly:
 
-```powershell
-C:\Users\sruth\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe backend\server.py
 ```
 
 ## What It Does
